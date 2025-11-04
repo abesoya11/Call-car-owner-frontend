@@ -1,4 +1,4 @@
-const apiBaseUrl = "http://localhost:3000/api";
+const apiBaseUrl = "http://localhost:3000";
 
 const globalVariables = {
   apiBaseUrl,

@@ -27,8 +27,10 @@ export const signup = async (userData) => {
 
     const data = await response.json();
 
+    console.log("Signup response data:", data);
+
     if (!response.ok) {
-      throw new Error(data.message || "Signup failed");
+      throw new Error(data.error || "Signup failed");
     }
 
     // Store token in localStorage

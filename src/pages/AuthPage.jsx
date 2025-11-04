@@ -30,14 +30,10 @@ function AuthPage() {
     try {
       if (isLogin) {
         // Login
-        // const result = await login({
-        //   email: formData.email,
-        //   password: formData.password,
-        // });
-        // only for demo and dev
-        localStorage.setItem("authToken", formData.password);
-        const result = { success: true, user: { email: formData.email } };
-        // remove above lines later
+        const result = await login({
+          email: formData.email,
+          password: formData.password,
+        });
 
         if (result.success) {
           console.log("Login successful:", result.user);
